@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>السلام ستيل | خراطة وتشكيل المعادن وصيانة معدات الورش</title>
-<meta name="description" content="السلام ستيل — ورشة متخصصة في خراطة وتشكيل المعادن، تصنيع قطع الغيار، التروس والبكرات، دايات ودرافيل مصانع العلف، وصيانة معدات الورش. شغل على المقاس وبجوار الشعراوي لمواد البناء.">
+<meta name="description" content="السلام ستيل — ورشة متخصصة في خراطة وتشكيل المعادن، تصنيع قطع الغيار، التروس والبكرات، دايات ودرافيل مصانع العلف، وصيانة معدات الورش. شغل على المقاس بطريق هرية الجديد، بجوار الشعراوي لمواد البناء.">
 <meta name="theme-color" content="#08090b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="السلام ستيل | خراطة وتشكيل المعادن">
@@ -26,10 +26,11 @@
   "geo": { "@type": "GeoCoordinates", "latitude": 30.59721, "longitude": 31.53004 },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "بجوار الشعراوي لمواد البناء",
+    "streetAddress": "طريق هرية الجديد، بجوار الشعراوي لمواد البناء",
     "addressCountry": "EG"
   },
   "areaServed": "EG",
+  "sameAs": ["https://www.youtube.com/@elsalamsteel"],
   "knowsAbout": ["خراطة المعادن", "تشكيل المعادن", "تصنيع قطع الغيار", "صيانة معدات الورش", "دايات ودرافيل مصانع العلف"]
 }
 </script>
@@ -179,7 +180,8 @@ header.site.scrolled{background:rgba(8,9,11,.82);backdrop-filter:blur(18px) satu
 /* ============ HERO ============ */
 .hero{position:relative;min-height:calc(100vh - 114px);min-height:calc(100svh - 114px);display:flex;align-items:center;overflow:hidden;padding:clamp(48px,7vw,90px) 0}
 .hero-media{position:absolute;inset:0;z-index:0;overflow:hidden;background:#060708}
-.hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.42;filter:saturate(.75) contrast(1.08)}
+.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.42;filter:saturate(.75) contrast(1.08);animation:heroDrift 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes heroDrift{from{transform:scale(1.04)}to{transform:scale(1.14) translate3d(-1.5%,-1%,0)}}
 .hero-media::after{
   content:"";position:absolute;inset:0;
   background:
@@ -197,6 +199,15 @@ header.site.scrolled{background:rgba(8,9,11,.82);backdrop-filter:blur(18px) satu
 .hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .hero-note{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:.8rem;color:var(--dim)}
 .hero-note svg{width:15px;height:15px;color:var(--accent)}
+.hero-play{display:inline-flex;align-items:center;gap:12px;margin-top:20px;padding-block:8px;padding-inline:8px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(12,14,17,.72);backdrop-filter:blur(10px);color:#eef1f5;cursor:pointer;transition:.25s;text-align:start;font:inherit}
+.hero-play:hover{border-color:rgba(255,106,0,.55);background:rgba(22,26,32,.92);transform:translateY(-2px)}
+.hero-play:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero-play .hp-ic{width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#120800;box-shadow:0 8px 22px -8px rgba(255,106,0,.85);transition:.25s}
+.hero-play:hover .hp-ic{transform:scale(1.08);background:#ff7d1f}
+.hero-play .hp-ic svg{width:16px;height:16px;margin-inline-start:2px}
+.hero-play .hp-txt{display:flex;flex-direction:column;gap:1px;line-height:1.35}
+.hero-play .hp-txt b{font-size:.84rem;font-weight:800}
+.hero-play .hp-txt span{font-size:.7rem;color:var(--dim)}
 .hero-card{
   background:linear-gradient(160deg,rgba(22,26,32,.9),rgba(12,14,17,.88));
   border:1px solid var(--line2);border-radius:22px;padding:26px;backdrop-filter:blur(16px);
@@ -301,15 +312,21 @@ header.site.scrolled{background:rgba(8,9,11,.82);backdrop-filter:blur(18px) satu
 .g-item:hover .g-play span{transform:scale(1.1);background:#ff7d1f}
 .g-type{position:absolute;top:11px;inset-inline-end:11px;z-index:2;font-size:.62rem;font-weight:800;letter-spacing:.08em;padding:4px 8px;border-radius:5px;background:rgba(5,6,8,.65);border:1px solid var(--line2);color:#d6dde5;backdrop-filter:blur(6px)}
 .g-item.is-video .g-type{color:var(--accent2);border-color:rgba(255,106,0,.35);background:rgba(255,106,0,.12)}
-.g-more{display:flex;justify-content:center;margin-top:30px}
+.g-more{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
 
 /* ============ LIGHTBOX ============ */
 .lightbox{position:fixed;inset:0;z-index:1200;background:rgba(4,5,7,.95);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:clamp(14px,4vw,50px);opacity:0;visibility:hidden;transition:.28s}
 .lightbox.open{opacity:1;visibility:visible}
 .lb-stage{position:relative;max-width:1100px;width:100%;max-height:86vh;display:flex;align-items:center;justify-content:center}
-.lb-stage img,.lb-stage video{max-width:100%;max-height:82vh;border-radius:14px;border:1px solid var(--line2);box-shadow:0 30px 80px -20px #000;background:#000}
+#lbContent{width:100%;display:flex;align-items:center;justify-content:center}
+.lb-stage img{max-width:100%;max-height:82vh;border-radius:14px;border:1px solid var(--line2);box-shadow:0 30px 80px -20px #000;background:#000}
+.yt-wrap{position:relative;width:min(100%,960px);aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 80px -20px #000;background:#000}
+.yt-wrap.vertical{width:min(100%,calc(76vh * .5625),405px);aspect-ratio:9/16}
+.yt-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .lb-cap{position:absolute;bottom:-46px;inset-inline:0;text-align:center;font-size:.85rem;color:#c6cfd8}
-.lb-count{position:absolute;top:-40px;inset-inline-start:0;font-size:.75rem;color:var(--dim);font-weight:700;letter-spacing:.08em}
+.lb-cap a{color:var(--accent2);font-weight:800;margin-inline-start:8px;white-space:nowrap;text-decoration:none}
+.lb-cap a:hover{text-decoration:underline}
+.lb-count{position:absolute;top:-40px;right:0;direction:ltr;font-size:.75rem;color:var(--dim);font-weight:700;letter-spacing:.08em}
 .lb-close{position:absolute;top:-46px;inset-inline-end:0;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:#fff;transition:.2s;background:rgba(255,255,255,.04)}
 .lb-close:hover{background:var(--accent);color:#120800;border-color:var(--accent)}
 .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(10,11,14,.7);display:grid;place-items:center;color:#fff;transition:.2s;backdrop-filter:blur(8px);z-index:3}
@@ -525,7 +542,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .reveal{opacity:1;transform:none}
-  .hero-media video{display:none}
+  .hero-media img{animation:none}
   .marquee-track{animation:none}
 }
 </style>
@@ -543,7 +560,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
       <span class="tb-item"><span class="dot"></span> ورشة خراطة وتشكيل معادن</span>
       <span class="tb-item">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-        بجوار الشعراوي لمواد البناء
+        طريق هرية الجديد، بجوار الشعراوي لمواد البناء
       </span>
     </div>
     <div class="tb-left">
@@ -607,9 +624,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
 <!-- ===== HERO ===== -->
 <section class="hero" id="home">
   <div class="hero-media" aria-hidden="true">
-    <video autoplay muted loop playsinline poster="media/posters/hero-poster.jpg">
-      <source src="media/videos/hero.mp4" type="video/mp4">
-    </video>
+    <img src="media/posters/hero-poster.jpg" alt="">
   </div>
   <div class="wrap">
     <div class="hero-grid">
@@ -634,8 +649,12 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         </div>
         <div class="hero-note">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>
-          شغل على المقاس · تصنيع وصيانة · بجوار الشعراوي لمواد البناء
+          شغل على المقاس · تصنيع وصيانة · طريق هرية الجديد، بجوار الشعراوي لمواد البناء
         </div>
+        <button type="button" class="hero-play" id="heroPlay">
+          <span class="hp-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="hp-txt"><b>شاهد الورشة بالفيديو</b><span>13 ثانية من جوه المخرطة</span></span>
+        </button>
       </div>
 
       <aside class="hero-card reveal" data-d="2">
@@ -680,7 +699,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
     </div>
     <div class="hs-item">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-      <div><b>موقع ثابت</b><span>بجوار الشعراوي لمواد البناء</span></div>
+      <div><b>طريق هرية الجديد</b><span>بجوار الشعراوي لمواد البناء</span></div>
     </div>
   </div>
 </div>
@@ -850,11 +869,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>شغل على المخرطة</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/sparks.mp4" data-poster="media/posters/sparks.jpg" data-cap="خراطة مع شرار">
-        <img src="media/posters/sparks.jpg" alt="خراطة معدن وشرار متطاير" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="uE9pEqdJ_fQ" data-orient="v" data-cap="لحام وتشكيل معادن">
+        <img src="https://i.ytimg.com/vi/uE9pEqdJ_fQ/hq720.jpg" alt="لحام وتشكيل معادن في الورشة" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>خراطة مع شرار</b></figcaption>
+        <figcaption class="g-cap"><b>لحام وتشكيل معادن</b></figcaption>
       </figure>
       <figure class="g-item wide reveal" data-type="photo" data-src="media/photos/g01.jpg" data-cap="قرص معدني كبير">
         <img src="media/photos/g01.jpg" alt="قرص معدني كبير بعد الخراطة" loading="lazy" decoding="async">
@@ -866,22 +885,22 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>تروس معدنية</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/shaft-turning.mp4" data-poster="media/posters/shaft-turning.jpg" data-cap="خراطة عمود">
-        <img src="media/posters/shaft-turning.jpg" alt="خراطة عمود معدني على المخرطة" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="R2QrOG2rx7E" data-orient="v" data-cap="شغل المخرطة: خراطة عمود خطوة بخطوة">
+        <img src="https://i.ytimg.com/vi/R2QrOG2rx7E/hq720.jpg" alt="خراطة عمود على المخرطة خطوة بخطوة" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>خراطة عمود</b></figcaption>
+        <figcaption class="g-cap"><b>خراطة عمود خطوة بخطوة</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g02.jpg" data-cap="بكرة معدنية">
         <img src="media/photos/g02.jpg" alt="بكرة معدنية مشطوفة" loading="lazy" decoding="async">
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>بكرة معدنية</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/gear-machining.mp4" data-poster="media/posters/gear-machining.jpg" data-cap="تشغيل ترس">
-        <img src="media/posters/gear-machining.jpg" alt="تشغيل ترس على المخرطة" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="yks-IDW2-p4" data-orient="h" data-cap="تروس وبكرات: تصنيع بدل التالف">
+        <img src="https://i.ytimg.com/vi/yks-IDW2-p4/mqdefault.jpg" alt="تصنيع تروس وبكرات بدل التالف" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>تشغيل ترس</b></figcaption>
+        <figcaption class="g-cap"><b>تروس وبكرات: تصنيع بدل التالف</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g04.jpg" data-cap="داية مصنع علف">
         <img src="media/photos/g04.jpg" alt="داية معدنية مثقبة لمصنع علف" loading="lazy" decoding="async">
@@ -893,11 +912,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>حلقة معدنية كبيرة</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/lathe-operation.mp4" data-poster="media/posters/lathe-operation.jpg" data-cap="شغل على المخرطة">
-        <img src="media/posters/lathe-operation.jpg" alt="تشغيل قطعة معدنية على المخرطة" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="5rbqCSJEfDE" data-orient="v" data-cap="دقة في المقاسات">
+        <img src="https://i.ytimg.com/vi/5rbqCSJEfDE/hq720.jpg" alt="دقة في المقاسات على المخرطة" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>شغل على المخرطة</b></figcaption>
+        <figcaption class="g-cap"><b>دقة في المقاسات</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g07.jpg" data-cap="أعمدة ومحاور">
         <img src="media/photos/g07.jpg" alt="مجموعة أعمدة ومحاور معدنية" loading="lazy" decoding="async">
@@ -909,11 +928,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>قرص أحمر</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/auger.mp4" data-poster="media/posters/auger.jpg" data-cap="تصنيع حلزون">
-        <img src="media/posters/auger.jpg" alt="تصنيع حلزون معدني" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="QQmNVCMVou8" data-orient="v" data-cap="تصنيع بريمة (أوجر) على المقاس">
+        <img src="https://i.ytimg.com/vi/QQmNVCMVou8/hq720.jpg" alt="تصنيع بريمة أوجر على المقاس" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>تصنيع حلزون</b></figcaption>
+        <figcaption class="g-cap"><b>تصنيع بريمة (أوجر)</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g10.jpg" data-cap="قطع غيار معدات">
         <img src="media/photos/g10.jpg" alt="قطع غيار معدات معدنية" loading="lazy" decoding="async">
@@ -925,11 +944,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>تجميع معدة</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/long-shaft.mp4" data-poster="media/posters/long-shaft.jpg" data-cap="عمود طويل">
-        <img src="media/posters/long-shaft.jpg" alt="خراطة عمود معدني طويل" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="lXG8uLGMkXg" data-orient="v" data-cap="عمود طويل: ضبط واستقامة">
+        <img src="https://i.ytimg.com/vi/lXG8uLGMkXg/hq720.jpg" alt="ضبط واستقامة عمود معدني طويل" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>عمود طويل</b></figcaption>
+        <figcaption class="g-cap"><b>عمود طويل: ضبط واستقامة</b></figcaption>
       </figure>
       <figure class="g-item wide reveal" data-type="photo" data-src="media/photos/g13.jpg" data-cap="تشطيب قرص على المخرطة">
         <img src="media/photos/g13.jpg" alt="تشطيب قرص معدني على المخرطة" loading="lazy" decoding="async">
@@ -941,11 +960,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>ترس وعمود</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/die-work.mp4" data-poster="media/posters/die-work.jpg" data-cap="شغل داية">
-        <img src="media/posters/die-work.jpg" alt="تشغيل داية معدنية" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="-Ep3ic-b1Y4" data-orient="v" data-cap="دايات مصانع العلف: تصنيع وتجليخ">
+        <img src="https://i.ytimg.com/vi/-Ep3ic-b1Y4/hq720.jpg" alt="تصنيع وتجليخ دايات مصانع العلف" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>شغل داية</b></figcaption>
+        <figcaption class="g-cap"><b>دايات مصانع العلف</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g15.jpg" data-cap="فلانشة معدنية">
         <img src="media/photos/g15.jpg" alt="فلانشة معدنية دائرية" loading="lazy" decoding="async">
@@ -957,11 +976,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>تحميل قطع غيار</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/machine-repair.mp4" data-poster="media/posters/machine-repair.jpg" data-cap="صيانة معدة">
-        <img src="media/posters/machine-repair.jpg" alt="صيانة معدة ورشة" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="mWzKYwoKm1w" data-orient="v" data-cap="صيانة معدات الورش">
+        <img src="https://i.ytimg.com/vi/mWzKYwoKm1w/hq720.jpg" alt="صيانة معدات الورش" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>صيانة معدة</b></figcaption>
+        <figcaption class="g-cap"><b>صيانة معدات الورش</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g17.jpg" data-cap="معدة ورشة">
         <img src="media/photos/g17.jpg" alt="معدة ورشة معدنية برتقالية" loading="lazy" decoding="async">
@@ -973,11 +992,11 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>تشكيل أقواس</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/precision-work.mp4" data-poster="media/posters/precision-work.jpg" data-cap="تشطيب دقيق">
-        <img src="media/posters/precision-work.jpg" alt="تشطيب دقيق لقطعة معدنية" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="D0c-lAIGeFM" data-orient="v" data-cap="خراطة أعمدة على المقاس">
+        <img src="https://i.ytimg.com/vi/D0c-lAIGeFM/hq720.jpg" alt="خراطة أعمدة معدنية على المقاس" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>تشطيب دقيق</b></figcaption>
+        <figcaption class="g-cap"><b>خراطة أعمدة على المقاس</b></figcaption>
       </figure>
       <figure class="g-item reveal" data-type="photo" data-src="media/photos/g08.jpg" data-cap="عمود مخروط">
         <img src="media/photos/g08.jpg" alt="عمود معدني مخروط" loading="lazy" decoding="async">
@@ -989,15 +1008,19 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <span class="g-type">صورة</span>
         <figcaption class="g-cap"><b>قطعة تشكيل</b></figcaption>
       </figure>
-      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/hero.mp4" data-poster="media/posters/hero-poster.jpg" data-cap="خراطة عمود كبير">
-        <img src="media/posters/hero-poster.jpg" alt="خراطة عمود معدني كبير" loading="lazy" decoding="async">
+      <figure class="g-item is-video reveal" data-type="video" data-yt="WJYaZ1u01Tk" data-orient="h" data-cap="السلام ستيل: من المعدن الخام لقطعة شغالة">
+        <img src="https://i.ytimg.com/vi/WJYaZ1u01Tk/mqdefault.jpg" alt="من المعدن الخام لقطعة شغالة في ورشة السلام ستيل" loading="lazy" decoding="async">
         <span class="g-type">فيديو</span>
         <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
-        <figcaption class="g-cap"><b>خراطة عمود كبير</b></figcaption>
+        <figcaption class="g-cap"><b>من المعدن الخام لقطعة شغالة</b></figcaption>
       </figure>
     </div>
 
     <div class="g-more reveal">
+      <a href="https://www.youtube.com/@elsalamsteel" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+        شاهد فيديوهات أكتر على يوتيوب
+      </a>
       <a href="https://wa.me/201280523698?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%B4%D8%BA%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1%20%D9%88%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9." target="_blank" rel="noopener" class="btn btn-ghost">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
         اطلب شغل زيه على واتساب
@@ -1199,7 +1222,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
       <div class="contact-side">
         <a class="info-card reveal" data-d="1" href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener">
           <span class="ic-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
-          <div><b>الموقع</b><span>بجوار الشعراوي لمواد البناء</span></div>
+          <div><b>الموقع</b><span>طريق هرية الجديد، بجوار الشعراوي لمواد البناء</span></div>
           <span class="ic-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
         </a>
 
@@ -1217,7 +1240,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
             referrerpolicy="no-referrer-when-downgrade"
             allowfullscreen></iframe>
           <div class="map-overlay">
-            <div class="mo-txt"><b>السلام ستيل</b><span>30.59721, 31.53004 · بجوار الشعراوي لمواد البناء</span></div>
+            <div class="mo-txt"><b>السلام ستيل</b><span>30.59721, 31.53004 · طريق هرية الجديد، بجوار الشعراوي لمواد البناء</span></div>
             <a href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener" class="btn btn-primary btn-sm">افتح الخريطة</a>
           </div>
         </div>
@@ -1305,6 +1328,9 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
           <a href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener" aria-label="الموقع">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
           </a>
+          <a href="https://www.youtube.com/@elsalamsteel" target="_blank" rel="noopener" aria-label="يوتيوب">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg>
+          </a>
         </div>
       </div>
 
@@ -1323,7 +1349,7 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
         <h4>تواصل معانا</h4>
         <div class="fc-contact">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          <div><b>العنوان</b>بجوار الشعراوي لمواد البناء</div>
+          <div><b>العنوان</b>طريق هرية الجديد، بجوار الشعراوي لمواد البناء</div>
         </div>
         <div class="fc-contact">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
@@ -1454,12 +1480,8 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
     revealEls.forEach(el => el.classList.add('in'));
   }
 
-  /* ---------- hero video ---------- */
-  const heroVideo = $('.hero-media video');
-  if (heroVideo && reduceMotion) {
-    heroVideo.pause();
-    heroVideo.removeAttribute('autoplay');
-  }
+  /* ---------- hero video (opens YouTube in lightbox) ---------- */
+  const heroPlay = $('#heroPlay');
 
   /* ---------- gallery filter ---------- */
   const gallery = $('#gallery');
@@ -1494,30 +1516,51 @@ footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp
     lbContent.innerHTML = '';
     const type = item.dataset.type;
     if (type === 'video') {
-      const v = document.createElement('video');
-      v.src = item.dataset.src;
-      v.poster = item.dataset.poster || '';
-      v.controls = true;
-      v.autoplay = true;
-      v.playsInline = true;
-      v.muted = true;
-      v.preload = 'metadata';
-      lbContent.appendChild(v);
+      const id = item.dataset.yt;
+      const vertical = item.dataset.orient === 'v';
+      const wrap = document.createElement('div');
+      wrap.className = 'yt-wrap' + (vertical ? ' vertical' : '');
+      const iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3';
+      iframe.title = item.dataset.cap || 'فيديو من ورشة السلام ستيل';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.allowFullscreen = true;
+      wrap.appendChild(iframe);
+      lbContent.appendChild(wrap);
+      lbCap.innerHTML = '';
+      const title = document.createElement('span');
+      title.textContent = item.dataset.cap || '';
+      const link = document.createElement('a');
+      link.href = vertical ? 'https://www.youtube.com/shorts/' + id : 'https://www.youtube.com/watch?v=' + id;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = 'شاهد على يوتيوب ↗';
+      lbCap.append(title, ' ', link);
     } else {
       const img = document.createElement('img');
       img.src = item.dataset.src;
       img.alt = item.dataset.cap || 'عمل من ورشة السلام ستيل';
       lbContent.appendChild(img);
+      lbCap.textContent = item.dataset.cap || '';
     }
-    lbCap.textContent = item.dataset.cap || '';
-    lbCount.textContent = (lbIndex + 1) + ' / ' + lbItems.length;
+    const single = lbItems.length < 2;
+    lbCount.textContent = single ? '' : (lbIndex + 1) + ' / ' + lbItems.length;
+    $('#lbPrev').style.visibility = single ? 'hidden' : '';
+    $('#lbNext').style.visibility = single ? 'hidden' : '';
   }
-  function openLightbox(item) {
-    lbItems = visibleItems();
+  function openLightbox(item, list) {
+    lbItems = list || visibleItems();
     lbIndex = Math.max(0, lbItems.indexOf(item));
     renderLightbox();
     lightbox.classList.add('open');
     document.body.classList.add('locked');
+  }
+  if (heroPlay) {
+    heroPlay.addEventListener('click', () => {
+      const heroItem = { dataset: { type: 'video', yt: 'WJYaZ1u01Tk', orient: 'h', cap: 'السلام ستيل: من المعدن الخام لقطعة شغالة' } };
+      openLightbox(heroItem, [heroItem]);
+    });
   }
   function closeLightbox() {
     lightbox.classList.remove('open');
