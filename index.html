@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>السلام ستيل | خراطة وتشكيل المعادن وصيانة معدات الورش</title>
+<meta name="description" content="السلام ستيل — ورشة متخصصة في خراطة وتشكيل المعادن، تصنيع قطع الغيار، التروس والبكرات، دايات ودرافيل مصانع العلف، وصيانة معدات الورش. شغل على المقاس وبجوار الشعراوي لمواد البناء.">
+<meta name="theme-color" content="#08090b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="السلام ستيل | خراطة وتشكيل المعادن">
+<meta property="og:description" content="خراطة وتشكيل المعادن، تصنيع قطع الغيار، وصيانة معدات الورش ومصانع العلف — شغل على المقاس.">
+<meta property="og:image" content="media/posters/hero-poster.jpg">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6a00'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%230a0b0d' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%230a0b0d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "السلام ستيل",
+  "description": "ورشة خراطة وتشكيل المعادن وصيانة معدات الورش ومصانع العلف",
+  "image": "media/posters/hero-poster.jpg",
+  "telephone": ["+201280523698", "+201271789263", "+201284601117"],
+  "geo": { "@type": "GeoCoordinates", "latitude": 30.59721, "longitude": 31.53004 },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "بجوار الشعراوي لمواد البناء",
+    "addressCountry": "EG"
+  },
+  "areaServed": "EG",
+  "knowsAbout": ["خراطة المعادن", "تشكيل المعادن", "تصنيع قطع الغيار", "صيانة معدات الورش", "دايات ودرافيل مصانع العلف"]
+}
+</script>
+<style>
+/* ============ RESET & TOKENS ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#08090b; --bg2:#0c0e11; --panel:#111419; --panel2:#161a20;
+  --line:rgba(255,255,255,.085); --line2:rgba(255,255,255,.16);
+  --text:#eef1f5; --muted:#9aa4b0; --dim:#6d7783;
+  --accent:#ff6a00; --accent2:#ffab4d; --steel:#c9d2dc;
+  --green:#22c55e; --wa:#25d366;
+  --radius:18px; --radius-sm:12px;
+  --max:1240px;
+  --font-body:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  --font-display:'Tajawal','Cairo',system-ui,sans-serif;
+  --shadow:0 24px 70px -30px rgba(0,0,0,.85);
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  font-family:var(--font-body);background:var(--bg);color:var(--text);
+  line-height:1.75;font-size:16px;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body.locked{overflow:hidden}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style:none}
+::selection{background:var(--accent);color:#0a0b0d}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:#0a0b0d}
+::-webkit-scrollbar-thumb{background:#2a3038;border-radius:20px}
+::-webkit-scrollbar-thumb:hover{background:#3a424c}
+
+/* ============ BACKGROUND GRID ============ */
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px);
+  background-size:72px 72px;
+  -webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 78%);
+  mask-image:radial-gradient(ellipse at 50% 0%,#000 0%,transparent 78%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(700px 420px at 85% -5%,rgba(255,106,0,.10),transparent 70%),
+    radial-gradient(600px 500px at 8% 30%,rgba(70,110,160,.06),transparent 70%);
+}
+
+/* ============ SKIP LINK ============ */
+.skip-link{position:fixed;top:-70px;right:16px;z-index:2000;background:var(--accent);color:#120800;padding:10px 16px;border-radius:9px;font-weight:800;font-size:.85rem;transition:.2s;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.skip-link:focus{top:12px}
+
+/* ============ LAYOUT ============ */
+.wrap{width:min(100% - 40px,var(--max));margin-inline:auto;position:relative;z-index:1}
+section{position:relative;z-index:1}
+.sec{padding:clamp(64px,8vw,110px) 0}
+.sec-tight{padding:clamp(48px,6vw,80px) 0}
+
+/* ============ TYPE ============ */
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:800;line-height:1.18;letter-spacing:-.5px}
+p{color:var(--muted)}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;font-family:var(--font-body);
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent2);margin-bottom:16px;
+}
+.kicker::before{content:"";width:28px;height:2px;background:var(--accent);display:block}
+.sec-head{max-width:720px;margin-bottom:clamp(34px,4vw,52px)}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,3rem);margin-bottom:14px;text-wrap:balance}
+.sec-head p{font-size:1.02rem;max-width:620px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head.center .kicker{justify-content:center}
+.sec-head.center .kicker::before{display:none}
+.sec-head.center p{margin-inline:auto}
+.sec-head.split{max-width:none;display:grid;grid-template-columns:1.15fr .85fr;column-gap:clamp(24px,4vw,56px);row-gap:12px;align-items:end}
+.sec-head.split .kicker{grid-column:1/-1;margin-bottom:0}
+.sec-head.split h2{margin-bottom:0}
+.sec-head.split p{max-width:none;margin-bottom:6px}
+.grad{
+  background:linear-gradient(100deg,var(--accent) 0%,var(--accent2) 60%,#ffd9a8 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 26px;border-radius:999px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;transition:.25s ease;white-space:nowrap;
+}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent),#ff8a2b);color:#140a02;
+  box-shadow:0 12px 34px -14px rgba(255,106,0,.85);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 40px -14px rgba(255,106,0,.95)}
+.btn-ghost{border-color:var(--line2);background:rgba(255,255,255,.03);color:var(--text);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent2);transform:translateY(-2px)}
+.btn-wa{background:#1f8f4d;color:#fff}
+.btn-wa:hover{background:#23a558;transform:translateY(-2px)}
+.btn-sm{padding:10px 18px;font-size:.85rem}
+
+/* ============ PROGRESS + HEADER ============ */
+#progress{position:fixed;top:0;right:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:1000;transition:width .1s linear}
+.topbar{background:#050607;border-bottom:1px solid var(--line);font-size:.8rem;color:var(--muted);position:relative;z-index:60}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:38px;flex-wrap:wrap;padding-block:6px}
+.topbar a{transition:.2s}
+.topbar a:hover{color:var(--accent2)}
+.topbar .tb-left,.topbar .tb-right{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.topbar .tb-item{display:inline-flex;align-items:center;gap:7px}
+.topbar svg{width:14px;height:14px;color:var(--accent)}
+.topbar .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(255,106,0,.15)}
+header.site{position:sticky;top:0;z-index:900;transition:.3s ease;border-bottom:1px solid transparent}
+header.site.scrolled{background:rgba(8,9,11,.82);backdrop-filter:blur(18px) saturate(140%);border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;flex:none}
+.brand-mark{width:44px;height:44px;flex:none;filter:drop-shadow(0 6px 14px rgba(255,106,0,.25))}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font-family:var(--font-display);font-size:1.22rem;font-weight:900;letter-spacing:-.4px}
+.brand-txt span{font-size:.66rem;color:var(--muted);letter-spacing:.05em}
+.nav-links{display:flex;align-items:center;gap:4px}
+.nav-links a{position:relative;padding:9px 14px;font-size:.9rem;font-weight:600;color:#c4cbd4;border-radius:9px;transition:.2s}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.045)}
+.nav-links a.active{color:var(--accent2)}
+.nav-links a.active::after{content:"";position:absolute;bottom:2px;left:50%;transform:translateX(-50%);width:16px;height:2px;border-radius:2px;background:var(--accent)}
+.nav-cta{display:flex;align-items:center;gap:10px;flex:none}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line2);border-radius:11px;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:19px;height:2px;background:var(--text);border-radius:2px;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{
+  position:fixed;inset:0;z-index:850;background:rgba(6,7,9,.97);backdrop-filter:blur(20px);
+  display:flex;flex-direction:column;justify-content:center;padding:90px 32px 40px;
+  opacity:0;visibility:hidden;transition:.3s ease;
+}
+.mobile-menu.open{opacity:1;visibility:visible}
+.mobile-menu a{font-family:var(--font-display);font-size:1.7rem;font-weight:800;padding:14px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:#d8dee6}
+.mobile-menu a:hover{color:var(--accent2)}
+.mobile-menu a span{font-size:.8rem;font-family:var(--font-body);color:var(--dim);font-weight:600}
+.mobile-menu .mm-actions{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.mobile-menu .mm-actions .btn{flex:1}
+
+/* ============ HERO ============ */
+.hero{position:relative;min-height:calc(100vh - 114px);min-height:calc(100svh - 114px);display:flex;align-items:center;overflow:hidden;padding:clamp(48px,7vw,90px) 0}
+.hero-media{position:absolute;inset:0;z-index:0;overflow:hidden;background:#060708}
+.hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover;opacity:.42;filter:saturate(.75) contrast(1.08)}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(to left,rgba(8,9,11,.97) 0%,rgba(8,9,11,.78) 42%,rgba(8,9,11,.42) 100%),
+    linear-gradient(to top,rgba(8,9,11,1) 0%,transparent 32%),
+    linear-gradient(to bottom,rgba(8,9,11,.65) 0%,transparent 30%);
+}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(28px,4vw,64px);align-items:center;position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 8px;border:1px solid rgba(255,106,0,.35);background:rgba(255,106,0,.09);border-radius:999px;font-size:.76rem;font-weight:700;color:#ffc496;margin-bottom:22px;backdrop-filter:blur(8px)}
+.hero-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,106,0,.18);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(255,106,0,.18)}50%{box-shadow:0 0 0 8px rgba(255,106,0,.05)}}
+.hero h1{font-size:clamp(2.35rem,5.2vw,4.5rem);font-weight:900;line-height:1.12;letter-spacing:-1.5px;margin-bottom:20px;text-wrap:balance}
+.hero h1 .line{display:block}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.14rem);color:#b9c2cc;max-width:590px;margin-bottom:30px;line-height:1.9}
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-note{display:flex;align-items:center;gap:8px;margin-top:22px;font-size:.8rem;color:var(--dim)}
+.hero-note svg{width:15px;height:15px;color:var(--accent)}
+.hero-card{
+  background:linear-gradient(160deg,rgba(22,26,32,.9),rgba(12,14,17,.88));
+  border:1px solid var(--line2);border-radius:22px;padding:26px;backdrop-filter:blur(16px);
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.hero-card::before{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.hero-card h3{font-size:1.02rem;margin-bottom:4px;display:flex;align-items:center;gap:9px}
+.hero-card h3 svg{width:18px;height:18px;color:var(--accent)}
+.hero-card .hc-sub{font-size:.78rem;color:var(--dim);margin-bottom:18px}
+.hc-list{display:grid;gap:2px}
+.hc-list li{display:flex;align-items:center;gap:11px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.07);font-size:.88rem;color:#c8d0d9}
+.hc-list li:last-child{border-bottom:0}
+.hc-list .num{font-family:var(--font-display);font-size:.72rem;font-weight:800;color:var(--accent);min-width:22px}
+.hc-list svg{width:15px;height:15px;color:var(--accent);flex:none}
+.hc-foot{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hc-foot .txt{font-size:.74rem;color:var(--dim);line-height:1.5}
+.hc-foot a{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;font-weight:800;color:var(--accent2)}
+.hc-foot a svg{width:15px;height:15px}
+.hero-strip{border-top:1px solid var(--line);background:rgba(9,10,12,.6);backdrop-filter:blur(10px);position:relative;z-index:2}
+.hero-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}
+.hs-item{display:flex;align-items:center;gap:12px;padding:20px 22px;border-inline-start:1px solid var(--line)}
+.hs-item:first-child{border-inline-start:0}
+.hs-item svg{width:22px;height:22px;color:var(--accent);flex:none}
+.hs-item b{display:block;font-size:.9rem;font-weight:800;line-height:1.3}
+.hs-item span{display:block;font-size:.73rem;color:var(--dim)}
+</style>
+
+<style>
+/* ============ MARQUEE ============ */
+.marquee{background:var(--accent);color:#120800;overflow:hidden;border-block:1px solid rgba(0,0,0,.15);position:relative;z-index:2}
+.marquee-track{display:flex;width:max-content;animation:marq 32s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{display:inline-flex;align-items:center;gap:22px;padding:13px 22px;font-weight:900;font-size:.85rem;letter-spacing:.02em;white-space:nowrap}
+.marquee-track span::after{content:"";width:6px;height:6px;background:#120800;transform:rotate(45deg);display:block;opacity:.55}
+@keyframes marq{to{transform:translateX(50%)}}
+
+/* ============ SERVICES ============ */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc{
+  position:relative;background:linear-gradient(165deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px 26px;
+  overflow:hidden;transition:.3s ease;
+}
+.svc::before{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:.3s}
+.svc:hover{transform:translateY(-5px);border-color:rgba(255,106,0,.3);box-shadow:0 24px 50px -28px rgba(0,0,0,.9)}
+.svc:hover::before{opacity:1}
+.svc-ico{
+  width:52px;height:52px;border-radius:13px;display:grid;place-items:center;margin-bottom:20px;
+  background:linear-gradient(145deg,rgba(255,106,0,.16),rgba(255,106,0,.04));
+  border:1px solid rgba(255,106,0,.25);color:var(--accent2);
+}
+.svc-ico svg{width:25px;height:25px}
+.svc h3{font-size:1.12rem;margin-bottom:9px}
+.svc p{font-size:.88rem;line-height:1.8;color:#9fa9b4}
+.svc .svc-tag{display:inline-flex;margin-top:16px;font-size:.68rem;font-weight:800;letter-spacing:.08em;color:var(--accent2);border:1px solid rgba(255,106,0,.22);background:rgba(255,106,0,.06);padding:4px 9px;border-radius:5px}
+.svc-num{position:absolute;top:18px;left:22px;font-family:var(--font-display);font-size:2.4rem;font-weight:900;color:rgba(255,255,255,.045);line-height:1}
+.cap-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:28px}
+.cap-chips span{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border:1px solid var(--line2);border-radius:999px;font-size:.8rem;font-weight:600;color:#c2cad3;background:rgba(255,255,255,.025);transition:.2s}
+.cap-chips span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.cap-chips span:hover{border-color:var(--accent);color:#fff;background:rgba(255,106,0,.06)}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(30px,5vw,72px);align-items:center}
+.about-media{position:relative;padding-bottom:38px}
+.am-main{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line2);box-shadow:var(--shadow);aspect-ratio:4/3.4}
+.am-main img{width:100%;height:100%;object-fit:cover}
+.am-main::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,9,11,.55),transparent 55%)}
+.am-small{position:absolute;inset-inline-end:-14px;bottom:0;width:52%;aspect-ratio:1/1;border-radius:16px;overflow:hidden;border:5px solid var(--bg);box-shadow:0 20px 40px -20px #000}
+.am-small img{width:100%;height:100%;object-fit:cover}
+.am-badge{position:absolute;top:18px;inset-inline-start:18px;z-index:2;display:flex;align-items:center;gap:9px;background:rgba(8,9,11,.72);border:1px solid var(--line2);backdrop-filter:blur(10px);border-radius:999px;padding:7px 14px;font-size:.72rem;font-weight:700;color:#dfe5ec}
+.am-badge i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(34,197,94,.15)}
+.about-txt h2{font-size:clamp(1.9rem,3.4vw,2.9rem);margin-bottom:16px;text-wrap:balance}
+.about-txt p{font-size:.98rem;margin-bottom:14px}
+.feature-list{display:grid;gap:14px;margin-top:26px}
+.feature-list li{display:flex;gap:13px;align-items:flex-start}
+.fl-ico{width:34px;height:34px;flex:none;border-radius:9px;display:grid;place-items:center;background:rgba(255,106,0,.1);border:1px solid rgba(255,106,0,.2);color:var(--accent);margin-top:2px}
+.fl-ico svg{width:17px;height:17px}
+.feature-list b{display:block;font-size:.94rem;font-weight:800;margin-bottom:2px}
+.feature-list span{display:block;font-size:.82rem;color:var(--dim);line-height:1.7}
+.about-cta{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
+
+/* ============ GALLERY ============ */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filters button{padding:9px 18px;border-radius:999px;border:1px solid var(--line2);font-size:.82rem;font-weight:700;color:#b7c0ca;transition:.2s;background:rgba(255,255,255,.02)}
+.filters button:hover{color:#fff;border-color:rgba(255,106,0,.4)}
+.filters button.active{background:var(--accent);border-color:var(--accent);color:#120800}
+.filters button .count{font-size:.68rem;opacity:.75;margin-inline-start:3px}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;grid-auto-flow:dense;gap:13px}
+.g-item{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#0d0f12;cursor:pointer}
+.g-item[hidden]{display:none}
+.g-item.wide{grid-column:span 2}
+.g-item.tall{grid-row:span 2}
+.g-item img,.g-item video{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);filter:saturate(.9)}
+.g-item:hover img,.g-item:hover video{transform:scale(1.06)}
+.g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,6,8,.85) 0%,rgba(5,6,8,.1) 55%,transparent 100%);opacity:.85;transition:.3s}
+.g-item:hover::after{opacity:1}
+.g-cap{position:absolute;inset-inline:0;bottom:0;z-index:2;padding:14px 14px 12px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.g-cap b{font-size:.82rem;font-weight:700;color:#eef1f5;line-height:1.35;text-shadow:0 2px 8px #000}
+.g-play{position:absolute;inset:0;z-index:2;display:grid;place-items:center;pointer-events:none}
+.g-play span{width:54px;height:54px;border-radius:50%;background:rgba(255,106,0,.92);color:#120800;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(255,106,0,.8);transition:.25s}
+.g-play svg{width:22px;height:22px;margin-inline-start:3px}
+.g-item:hover .g-play span{transform:scale(1.1);background:#ff7d1f}
+.g-type{position:absolute;top:11px;inset-inline-end:11px;z-index:2;font-size:.62rem;font-weight:800;letter-spacing:.08em;padding:4px 8px;border-radius:5px;background:rgba(5,6,8,.65);border:1px solid var(--line2);color:#d6dde5;backdrop-filter:blur(6px)}
+.g-item.is-video .g-type{color:var(--accent2);border-color:rgba(255,106,0,.35);background:rgba(255,106,0,.12)}
+.g-more{display:flex;justify-content:center;margin-top:30px}
+
+/* ============ LIGHTBOX ============ */
+.lightbox{position:fixed;inset:0;z-index:1200;background:rgba(4,5,7,.95);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:clamp(14px,4vw,50px);opacity:0;visibility:hidden;transition:.28s}
+.lightbox.open{opacity:1;visibility:visible}
+.lb-stage{position:relative;max-width:1100px;width:100%;max-height:86vh;display:flex;align-items:center;justify-content:center}
+.lb-stage img,.lb-stage video{max-width:100%;max-height:82vh;border-radius:14px;border:1px solid var(--line2);box-shadow:0 30px 80px -20px #000;background:#000}
+.lb-cap{position:absolute;bottom:-46px;inset-inline:0;text-align:center;font-size:.85rem;color:#c6cfd8}
+.lb-count{position:absolute;top:-40px;inset-inline-start:0;font-size:.75rem;color:var(--dim);font-weight:700;letter-spacing:.08em}
+.lb-close{position:absolute;top:-46px;inset-inline-end:0;width:38px;height:38px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:#fff;transition:.2s;background:rgba(255,255,255,.04)}
+.lb-close:hover{background:var(--accent);color:#120800;border-color:var(--accent)}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:rgba(10,11,14,.7);display:grid;place-items:center;color:#fff;transition:.2s;backdrop-filter:blur(8px);z-index:3}
+.lb-nav:hover{background:var(--accent);color:#120800;border-color:var(--accent)}
+.lb-prev{inset-inline-end:-64px}
+.lb-next{inset-inline-start:-64px}
+.lb-nav svg{width:20px;height:20px}
+</style>
+
+<style>
+/* ============ PROCESS ============ */
+.process{position:relative}
+.process-line{position:absolute;top:56px;inset-inline:8%;height:1px;background:linear-gradient(90deg,transparent,var(--line2) 12%,var(--line2) 88%,transparent);z-index:0}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative;z-index:1}
+.step{position:relative;padding-top:0}
+.step-num{
+  width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px;
+  background:linear-gradient(160deg,#1b1f26,#101317);border:1px solid var(--line2);
+  font-family:var(--font-display);font-size:1.05rem;font-weight:900;color:var(--accent2);
+  box-shadow:0 0 0 7px var(--bg);position:relative;z-index:2;transition:.3s;
+}
+.step:hover .step-num{border-color:var(--accent);background:linear-gradient(160deg,#2a1a0d,#15100b);transform:translateY(-3px)}
+.step h3{font-size:1rem;margin-bottom:7px}
+.step p{font-size:.82rem;line-height:1.8;color:var(--dim)}
+
+/* ============ WHY ============ */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.why{display:flex;gap:16px;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(160deg,var(--panel2),var(--panel));transition:.25s}
+.why:hover{border-color:rgba(255,106,0,.3);transform:translateY(-3px)}
+.why-ico{width:44px;height:44px;flex:none;border-radius:11px;display:grid;place-items:center;background:rgba(255,106,0,.1);border:1px solid rgba(255,106,0,.2);color:var(--accent2)}
+.why-ico svg{width:21px;height:21px}
+.why h3{font-size:.98rem;margin-bottom:5px}
+.why p{font-size:.83rem;line-height:1.75;color:var(--dim)}
+
+/* ============ TEAM ============ */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.person{position:relative;background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center;overflow:hidden;transition:.3s}
+.person::before{content:"";position:absolute;inset-inline:0;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:.3s}
+.person:hover{transform:translateY(-4px);border-color:rgba(255,106,0,.28)}
+.person:hover::before{opacity:1}
+.person-avatar{width:76px;height:76px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;font-family:var(--font-display);font-size:1.8rem;font-weight:900;color:var(--accent2);background:radial-gradient(circle at 30% 25%,rgba(255,106,0,.22),rgba(255,106,0,.04));border:1px solid rgba(255,106,0,.3);box-shadow:0 0 0 6px rgba(255,106,0,.04)}
+.person h3{font-size:1.12rem;margin-bottom:2px}
+.person .role{font-size:.74rem;color:var(--dim);margin-bottom:14px}
+.person .phone{display:inline-flex;align-items:center;gap:8px;font-size:1rem;font-weight:800;color:#e8edf2;direction:ltr;letter-spacing:.02em;margin-bottom:16px;font-variant-numeric:tabular-nums}
+.person .phone svg{width:16px;height:16px;color:var(--accent)}
+.person-actions{display:flex;gap:8px}
+.person-actions .btn{flex:1;padding:10px 12px;font-size:.78rem}
+
+/* ============ CONTACT ============ */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch}
+.quote{background:linear-gradient(165deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:clamp(24px,3vw,34px)}
+.quote h3{font-size:1.3rem;margin-bottom:6px}
+.quote > p{font-size:.85rem;margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.78rem;font-weight:700;color:#c3cbd4;margin-bottom:6px}
+.field input,.field select,.field textarea{
+  width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line2);
+  background:#0c0e11;color:var(--text);font-family:var(--font-body);font-size:.88rem;
+  transition:.2s;outline:none;
+}
+.field textarea{resize:vertical;min-height:86px;line-height:1.7}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,106,0,.12)}
+.field input.error,.field textarea.error{border-color:#ff5a5a;box-shadow:0 0 0 3px rgba(255,90,90,.12)}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%239aa4b0' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:left 14px center;padding-inline-start:38px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-note{font-size:.7rem;color:var(--dim);margin-top:10px;text-align:center}
+.quote .btn{width:100%;margin-top:4px}
+.contact-side{display:flex;flex-direction:column;gap:14px}
+.map-card{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line2);flex:1;min-height:260px;background:radial-gradient(circle at 50% 42%,rgba(255,106,0,.13),transparent 42%),linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px),#0d0f12;background-size:auto,36px 36px,36px 36px,auto}
+.map-card iframe{width:100%;height:100%;min-height:260px;border:0;filter:grayscale(.35) invert(.92) contrast(.9) hue-rotate(180deg);opacity:.92}
+.map-overlay{position:absolute;inset-inline:0;bottom:0;padding:16px;background:linear-gradient(to top,rgba(6,7,9,.94),transparent);display:flex;align-items:flex-end;justify-content:space-between;gap:12px;pointer-events:none}
+.map-overlay .mo-txt b{display:block;font-size:.86rem;font-weight:800}
+.map-overlay .mo-txt span{display:block;font-size:.72rem;color:var(--muted)}
+.map-overlay a{pointer-events:auto;flex:none}
+.info-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.info-card .ic-ico{width:40px;height:40px;flex:none;border-radius:10px;display:grid;place-items:center;background:rgba(255,106,0,.1);border:1px solid rgba(255,106,0,.2);color:var(--accent)}
+.info-card .ic-ico svg{width:19px;height:19px}
+.info-card b{display:block;font-size:.84rem;font-weight:800}
+.info-card span{display:block;font-size:.75rem;color:var(--dim);line-height:1.6}
+.info-card .ic-go{margin-inline-start:auto;color:var(--dim);transition:.2s}
+.info-card:hover .ic-go{color:var(--accent);transform:translateX(-3px)}
+.info-card .ic-go svg{width:18px;height:18px}
+
+/* ============ FAQ ============ */
+.faq-wrap{max-width:860px;margin-inline:auto}
+.faq{border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,var(--panel2),var(--panel));margin-bottom:10px;overflow:hidden;transition:.25s}
+.faq[open]{border-color:rgba(255,106,0,.3);background:linear-gradient(160deg,#191d23,#12151a)}
+.faq summary{list-style:none;cursor:pointer;padding:19px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:800;font-size:.95rem;color:#e4e9ef}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .plus{width:26px;height:26px;flex:none;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;position:relative;transition:.3s}
+.faq summary .plus::before,.faq summary .plus::after{content:"";position:absolute;background:var(--accent2);border-radius:2px;transition:.3s}
+.faq summary .plus::before{width:11px;height:1.6px}
+.faq summary .plus::after{width:1.6px;height:11px}
+.faq[open] summary .plus{background:var(--accent);border-color:var(--accent);transform:rotate(180deg)}
+.faq[open] summary .plus::before,.faq[open] summary .plus::after{background:#120800}
+.faq[open] summary .plus::after{opacity:0}
+.faq .faq-body{padding:0 22px 20px;font-size:.88rem;line-height:1.9;color:var(--muted)}
+
+/* ============ CTA BANNER ============ */
+.cta-band{position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(255,106,0,.3);background:linear-gradient(120deg,#2a1507 0%,#1a0f07 45%,#0d0f12 100%);padding:clamp(32px,5vw,56px);text-align:center}
+.cta-band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 20% 20%,rgba(255,106,0,.18),transparent 45%),radial-gradient(circle at 85% 80%,rgba(255,171,77,.1),transparent 45%);pointer-events:none}
+.cta-band::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:40px 40px;-webkit-mask-image:radial-gradient(circle at center,#000,transparent 75%);mask-image:radial-gradient(circle at center,#000,transparent 75%);pointer-events:none}
+.cta-band > *{position:relative;z-index:1}
+.cta-band h2{font-size:clamp(1.8rem,3.6vw,2.9rem);margin-bottom:12px;text-wrap:balance}
+.cta-band p{max-width:560px;margin:0 auto 26px;font-size:.98rem}
+.cta-band .cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* ============ FOOTER ============ */
+footer.site{background:#050607;border-top:1px solid var(--line);margin-top:clamp(60px,8vw,100px);position:relative;z-index:1}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1.2fr;gap:40px;padding:clamp(40px,5vw,64px) 0 40px}
+.foot-brand .brand{margin-bottom:16px}
+.foot-brand p{font-size:.85rem;max-width:330px;line-height:1.9}
+.foot-social{display:flex;gap:8px;margin-top:18px}
+.foot-social a{width:38px;height:38px;border-radius:10px;border:1px solid var(--line2);display:grid;place-items:center;color:var(--muted);transition:.2s}
+.foot-social a:hover{background:var(--accent);color:#120800;border-color:var(--accent);transform:translateY(-2px)}
+.foot-social svg{width:17px;height:17px}
+.foot-col h4{font-size:.9rem;margin-bottom:16px;color:#e8edf2}
+.foot-col ul{display:grid;gap:9px}
+.foot-col a{font-size:.83rem;color:var(--muted);transition:.2s;display:inline-flex;align-items:center;gap:7px}
+.foot-col a:hover{color:var(--accent2);transform:translateX(-3px)}
+.foot-col .fc-contact{display:flex;gap:9px;align-items:flex-start;font-size:.83rem;color:var(--muted);margin-bottom:11px}
+.foot-col .fc-contact svg{width:15px;height:15px;color:var(--accent);flex:none;margin-top:4px}
+.foot-col .fc-contact b{display:block;font-size:.75rem;color:#aeb8c3;font-weight:600}
+.foot-col .fc-contact span{direction:ltr;display:inline-block;font-weight:700;color:#dbe2ea}
+.foot-bottom{border-top:1px solid var(--line);padding:20px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.76rem;color:var(--dim)}
+.foot-bottom a{color:#aeb8c3}
+.foot-bottom a:hover{color:var(--accent2)}
+
+/* ============ FLOATING / MOBILE ============ */
+.floaters{position:fixed;inset-inline-start:20px;bottom:22px;z-index:800;display:flex;flex-direction:column;gap:10px}
+.fab{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.7);transition:.25s;border:1px solid rgba(255,255,255,.12)}
+.fab:hover{transform:translateY(-3px) scale(1.04)}
+.fab svg{width:24px;height:24px}
+.fab-wa{background:var(--wa);color:#062b15}
+.fab-call{background:var(--accent);color:#120800}
+.fab-top{background:#191d23;color:#cfd7df;width:44px;height:44px;opacity:0;visibility:hidden;transform:translateY(10px)}
+.fab-top.show{opacity:1;visibility:visible;transform:none}
+.fab-top svg{width:18px;height:18px}
+.mobile-bar{position:fixed;inset-inline:0;bottom:0;z-index:810;display:none;gap:8px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:rgba(7,8,10,.94);backdrop-filter:blur(16px);border-top:1px solid var(--line2)}
+.mobile-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:10px;font-size:.84rem;font-weight:800}
+.mobile-bar svg{width:18px;height:18px}
+
+/* ============ REVEAL ============ */.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.08s}
+.reveal[data-d="2"]{transition-delay:.16s}
+.reveal[data-d="3"]{transition-delay:.24s}
+.reveal[data-d="4"]{transition-delay:.32s}
+.reveal[data-d="5"]{transition-delay:.4s}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:1080px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-card{max-width:520px}
+  .hero{min-height:auto;padding-top:60px}
+  .hero-strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .hs-item:nth-child(3){border-inline-start:0}
+  .hs-item:nth-child(n+3){border-top:1px solid var(--line)}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+  .about-grid{grid-template-columns:1fr;gap:36px}
+  .about-media{max-width:560px}
+  .contact-grid{grid-template-columns:1fr}
+  .process-grid{grid-template-columns:repeat(2,1fr);gap:28px}
+  .process-line{display:none}
+  .sec-head.split{display:block}
+  .sec-head.split h2{margin-bottom:14px}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .nav-cta .btn{display:none}
+  .burger{display:flex}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .team-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .foot-brand{grid-column:1/-1}
+  .lb-prev{inset-inline-end:8px}
+  .lb-next{inset-inline-start:8px}
+}
+@media(max-width:680px){
+  .wrap{width:calc(100% - 32px)}
+  .topbar .tb-right{display:none}
+  .topbar .wrap{justify-content:center;min-height:34px}
+  .hero h1{letter-spacing:-.8px}
+  .hero-actions .btn{flex:1;justify-content:center}
+  .hero-strip .wrap{grid-template-columns:1fr 1fr}
+  .hs-item{padding:16px 14px;gap:9px}
+  .hs-item svg{width:18px;height:18px}
+  .hs-item b{font-size:.78rem}
+  .hs-item span{font-size:.66rem}
+  .services-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:9px}
+  .g-item.wide{grid-column:span 2}
+  .filters{justify-content:flex-start}
+  .process-grid{grid-template-columns:1fr}
+  .step{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start}
+  .step-num{width:56px;height:56px;margin:0;box-shadow:none}
+  .step-body{padding-top:2px}
+  .field-row{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr;gap:26px}
+  .foot-bottom{justify-content:center;text-align:center}
+  .mobile-bar{display:flex}
+  .floaters{display:none}
+  .fab-top{display:none}
+  body{padding-bottom:66px}
+  .lb-nav{width:40px;height:40px}
+  .lb-cap{bottom:-40px;font-size:.78rem}
+  .cta-band{border-radius:18px}
+  .sec{padding:56px 0}
+  .person-actions .btn{font-size:.74rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  .reveal{opacity:1;transform:none}
+  .hero-media video{display:none}
+  .marquee-track{animation:none}
+}
+</style>
+
+</head>
+
+<body>
+<a class="skip-link" href="#services">تخطّى إلى المحتوى</a>
+<div id="progress"></div>
+
+<!-- ===== TOP BAR ===== -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-right">
+      <span class="tb-item"><span class="dot"></span> ورشة خراطة وتشكيل معادن</span>
+      <span class="tb-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        بجوار الشعراوي لمواد البناء
+      </span>
+    </div>
+    <div class="tb-left">
+      <a href="tel:+201280523698" class="tb-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+        01280523698
+      </a>
+      <span class="tb-item" style="color:var(--dim)">|</span>
+      <a href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener" class="tb-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M2 12h20"/></svg>
+        الموقع على الخريطة
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="site" id="siteHeader">
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#home" class="brand" aria-label="السلام ستيل — الرئيسية">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M32 3 57 17v30L32 61 7 47V17L32 3Z" fill="#12151a" stroke="#ff6a00" stroke-width="2.4"/>
+          <circle cx="32" cy="32" r="13" stroke="#ff6a00" stroke-width="3.2" opacity=".95"/>
+          <circle cx="32" cy="32" r="4.6" fill="#ff6a00"/>
+          <path d="M32 13v6M32 45v6M13 32h6M45 32h6M18.6 18.6l4.3 4.3M41.1 41.1l4.3 4.3M45.4 18.6l-4.3 4.3M22.9 41.1l-4.3 4.3" stroke="#ff6a00" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-txt"><b>السلام ستيل</b><span>خراطة وتشكيل المعادن</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#home" class="active">الرئيسية</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#work">شغلنا</a>
+        <a href="#process">إزاي بنشتغل</a>
+        <a href="#team">تواصل</a>
+      </div>
+      <div class="nav-cta">
+        <a href="https://wa.me/201280523698?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9." target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.6-6c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3Z"/></svg>
+          اطلب على واتساب
+        </a>
+        <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">الرئيسية <span>01</span></a>
+  <a href="#services">خدماتنا <span>02</span></a>
+  <a href="#work">شغلنا <span>03</span></a>
+  <a href="#process">إزاي بنشتغل <span>04</span></a>
+  <a href="#team">تواصل معانا <span>05</span></a>
+  <div class="mm-actions">
+    <a href="tel:+201280523698" class="btn btn-primary">اتصل بينا</a>
+    <a href="https://wa.me/201280523698" target="_blank" rel="noopener" class="btn btn-wa">واتساب</a>
+  </div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-media" aria-hidden="true">
+    <video autoplay muted loop playsinline poster="media/posters/hero-poster.jpg">
+      <source src="media/videos/hero.mp4" type="video/mp4">
+    </video>
+  </div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge"><i></i> ورشة السلام ستيل · خراطة وتشكيل معادن</div>
+        <h1>
+          <span class="line">من المعدن الخام…</span>
+          <span class="line">لقطعة شغّالة <span class="grad">بدقة</span></span>
+        </h1>
+        <p class="lead">
+          ورشة متخصصة في خراطة وتشكيل المعادن، تصنيع قطع الغيار، التروس والبكرات، وصيانة معدات الورش ومصانع العلف. بننفّذ على مقاسك وبمواصفاتك — من القطعة الواحدة للمجموعة.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:+201280523698" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+            اتصل بينا دلوقتي
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+            ابعت طلبك
+          </a>
+        </div>
+        <div class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>
+          شغل على المقاس · تصنيع وصيانة · بجوار الشعراوي لمواد البناء
+        </div>
+      </div>
+
+      <aside class="hero-card reveal" data-d="2">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>
+          بنشتغل في إيه؟
+        </h3>
+        <div class="hc-sub">خدمات الورشة الأساسية</div>
+        <ul class="hc-list">
+          <li><span class="num">01</span> أعمدة ومحاور وخراطة دقيقة</li>
+          <li><span class="num">02</span> تروس وبكرات وقطع نقل حركة</li>
+          <li><span class="num">03</span> دايات ودرافيل مصانع العلف</li>
+          <li><span class="num">04</span> قطع غيار مخصصة على المقاس</li>
+          <li><span class="num">05</span> صيانة معدات الورش والمصانع</li>
+        </ul>
+        <div class="hc-foot">
+          <span class="txt">عندك قطعة أو مشكلة؟<br>ابعت صورة وهنقولك.</span>
+          <a href="https://wa.me/201280523698" target="_blank" rel="noopener">
+            واتساب
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HERO STRIP ===== -->
+<div class="hero-strip">
+  <div class="wrap">
+    <div class="hs-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3.4"/></svg>
+      <div><b>تصنيع على المقاس</b><span>مش قطع جاهزة</span></div>
+    </div>
+    <div class="hs-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2.2-2.2 2.8-2.8Z"/></svg>
+      <div><b>صيانة وإصلاح</b><span>بدل رمي المعدة</span></div>
+    </div>
+    <div class="hs-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h18M3 12h18M3 17h18"/><circle cx="7" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="14" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="9" cy="17" r="1.6" fill="currentColor" stroke="none"/></svg>
+      <div><b>قطع غيار مصانع العلف</b><span>دايات · درافيل · مكابس</span></div>
+    </div>
+    <div class="hs-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <div><b>موقع ثابت</b><span>بجوار الشعراوي لمواد البناء</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>خراطة معادن</span><span>تصنيع قطع غيار</span><span>تروس وبكرات</span><span>أعمدة ومحاور</span><span>دايات ودرافيل</span><span>صيانة معدات</span><span>تشكيل ولحام</span><span>تجليخ وتشطيب</span>
+    <span>خراطة معادن</span><span>تصنيع قطع غيار</span><span>تروس وبكرات</span><span>أعمدة ومحاور</span><span>دايات ودرافيل</span><span>صيانة معدات</span><span>تشكيل ولحام</span><span>تجليخ وتشطيب</span>
+  </div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head split reveal">
+      <span class="kicker">01 — خدماتنا</span>
+      <h2>خدمات ورشة <span class="grad">كاملة</span> تحت سقف واحد</h2>
+      <p>من خراطة القطعة الواحدة لتصنيع قطع غيار معدات كاملة — بنشتغل على المعدن بكل أشكاله، وبنسلّم على المقاس.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="svc reveal" data-d="1">
+        <span class="svc-num">01</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="1.7" fill="currentColor" stroke="none"/><path d="M12 2v3.2M12 18.8V22M2 12h3.2M18.8 12H22M4.9 4.9l2.3 2.3M16.8 16.8l2.3 2.3M19.1 4.9l-2.3 2.3M7.2 16.8l-2.3 2.3"/></svg>
+        </div>
+        <h3>خراطة المعادن</h3>
+        <p>خراطة داخلية وخارجية للأعمدة والمحاور والقطع الدائرية، بمقاسات مضبوطة حسب الطلب.</p>
+        <span class="svc-tag">TURNING</span>
+      </article>
+
+      <article class="svc reveal" data-d="2">
+        <span class="svc-num">02</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 21 7v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg>
+        </div>
+        <h3>تصنيع قطع الغيار</h3>
+        <p>قطعة مش موجودة في السوق؟ بنصنّعها من العينة أو الرسم أو المقاس اللي تحدده.</p>
+        <span class="svc-tag">CUSTOM PARTS</span>
+      </article>
+
+      <article class="svc reveal" data-d="3">
+        <span class="svc-num">03</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/><circle cx="12" cy="12" r="7.2" stroke-dasharray="2.4 3.2"/></svg>
+        </div>
+        <h3>تروس وبكرات</h3>
+        <p>تصنيع وتجليخ تروس وبكرات وقطع نقل الحركة اللي بتوقف خط الشغل.</p>
+        <span class="svc-tag">GEARS &amp; PULLEYS</span>
+      </article>
+
+      <article class="svc reveal" data-d="1">
+        <span class="svc-num">04</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5.5" rx="7" ry="3"/><path d="M5 5.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/><path d="M5 11.5v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>
+        </div>
+        <h3>معدات مصانع العلف</h3>
+        <p>دايات، درافيل، مكابس، وقطع غيار خطوط العلف — تصنيع وصيانة.</p>
+        <span class="svc-tag">FEED MILLS</span>
+      </article>
+
+      <article class="svc reveal" data-d="2">
+        <span class="svc-num">05</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2.2-2.2 2.8-2.8Z"/></svg>
+        </div>
+        <h3>صيانة معدات الورش</h3>
+        <p>فك وتركيب وإصلاح معدات الورش والمصانع، وتجهيز القطع التالفة بدل رميها.</p>
+        <span class="svc-tag">MAINTENANCE</span>
+      </article>
+
+      <article class="svc reveal" data-d="3">
+        <span class="svc-num">06</span>
+        <div class="svc-ico">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg>
+        </div>
+        <h3>تشكيل ولحام المعادن</h3>
+        <p>قص وتشكيل ولحام وتجميع القطع المعدنية، من القطعة الواحدة للمجموعة.</p>
+        <span class="svc-tag">FABRICATION</span>
+      </article>
+    </div>
+
+    <div class="cap-chips reveal" data-d="2">
+      <span>خراطة أعمدة طويلة</span>
+      <span>تجليخ وتشطيب أسطح</span>
+      <span>تصنيع تروس</span>
+      <span>ثقب وتوسيع</span>
+      <span>تشكيل حديد</span>
+      <span>لحام وتجميع</span>
+      <span>معايرة قطع غيار</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="sec-tight" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <div class="am-badge"><i></i> شغل حقيقي من الورشة</div>
+        <div class="am-main">
+          <img src="media/photos/g06.jpg" alt="فني بيشتغل على مخرطة معدنية في ورشة السلام ستيل" loading="lazy" decoding="async">
+        </div>
+        <div class="am-small">
+          <img src="media/photos/g13.jpg" alt="تشطيب قرص معدني على المخرطة" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <div class="about-txt reveal" data-d="1">
+        <span class="kicker">02 — مين إحنا</span>
+        <h2>ورشة بتفهم المعدن… <span class="grad">مش بس بتخرطه</span></h2>
+        <p>
+          السلام ستيل ورشة خراطة وتشكيل معادن بتشتغل على تصنيع قطع الغيار وصيانة معدات الورش والمصانع. من أول قطعة صغيرة لعمود كبير، بنتعامل مع المعدن على إنه شغل محتاج دقة — مش مجرد قطعة تتخرط.
+        </p>
+        <p>
+          بنشتغل على العينة أو الرسم أو المقاس، وبنوفر حلول للقطع اللي بتبقى صعب تتجاب جاهزة — وده اللي بيخلينا نقطة ثقة للورش ومصانع العلف اللي حوالينا.
+        </p>
+
+        <ul class="feature-list">
+          <li>
+            <span class="fl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg></span>
+            <div><b>شغل على المقاس</b><span>كل قطعة بتتنفذ حسب طلبك، مش قطعة جاهزة.</span></div>
+          </li>
+          <li>
+            <span class="fl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg></span>
+            <div><b>إيد بتشتغل كل يوم</b><span>خبرة عملية على المخرطة والمعدن، مش كلام نظري.</span></div>
+          </li>
+          <li>
+            <span class="fl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg></span>
+            <div><b>من القطعة للمعدة</b><span>بنصنّع وبنصلّح وبنركّب — متابعة من أول لآخر.</span></div>
+          </li>
+          <li>
+            <span class="fl-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg></span>
+            <div><b>تواصل مباشر</b><span>بتتكلم مع صاحب الورشة نفسه، من غير وسيط.</span></div>
+          </li>
+        </ul>
+
+        <div class="about-cta">
+          <a href="#work" class="btn btn-ghost">شوف شغلنا</a>
+          <a href="https://wa.me/201280523698" target="_blank" rel="noopener" class="btn btn-primary">كلمنا على واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">03 — من الورشة</span>
+      <h2>شغلنا <span class="grad">بيتكلم</span> عن نفسه</h2>
+      <p>قطعة من كل نوع: أعمدة، تروس، بكرات، دايات، وقطع غيار معدات. اضغط على أي صورة أو فيديو تشوفه بحجم أكبر.</p>
+    </div>
+
+    <div class="filters reveal" role="tablist" aria-label="فلترة الأعمال">
+      <button class="active" data-filter="all">الكل <span class="count">28</span></button>
+      <button data-filter="photo">صور <span class="count">18</span></button>
+      <button data-filter="video">فيديوهات <span class="count">10</span></button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <!-- photos -->
+      <figure class="g-item tall reveal" data-type="photo" data-src="media/photos/g06.jpg" data-cap="شغل على المخرطة">
+        <img src="media/photos/g06.jpg" alt="فني بيشتغل على مخرطة معدنية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>شغل على المخرطة</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/sparks.mp4" data-poster="media/posters/sparks.jpg" data-cap="خراطة مع شرار">
+        <img src="media/posters/sparks.jpg" alt="خراطة معدن وشرار متطاير" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>خراطة مع شرار</b></figcaption>
+      </figure>
+      <figure class="g-item wide reveal" data-type="photo" data-src="media/photos/g01.jpg" data-cap="قرص معدني كبير">
+        <img src="media/photos/g01.jpg" alt="قرص معدني كبير بعد الخراطة" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>قرص معدني كبير</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g03.jpg" data-cap="تروس معدنية">
+        <img src="media/photos/g03.jpg" alt="تروس معدنية مصنعة في الورشة" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>تروس معدنية</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/shaft-turning.mp4" data-poster="media/posters/shaft-turning.jpg" data-cap="خراطة عمود">
+        <img src="media/posters/shaft-turning.jpg" alt="خراطة عمود معدني على المخرطة" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>خراطة عمود</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g02.jpg" data-cap="بكرة معدنية">
+        <img src="media/photos/g02.jpg" alt="بكرة معدنية مشطوفة" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>بكرة معدنية</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/gear-machining.mp4" data-poster="media/posters/gear-machining.jpg" data-cap="تشغيل ترس">
+        <img src="media/posters/gear-machining.jpg" alt="تشغيل ترس على المخرطة" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>تشغيل ترس</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g04.jpg" data-cap="داية مصنع علف">
+        <img src="media/photos/g04.jpg" alt="داية معدنية مثقبة لمصنع علف" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>داية مصنع علف</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g05.jpg" data-cap="حلقة معدنية كبيرة">
+        <img src="media/photos/g05.jpg" alt="حلقة معدنية كبيرة بعد التشغيل" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>حلقة معدنية كبيرة</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/lathe-operation.mp4" data-poster="media/posters/lathe-operation.jpg" data-cap="شغل على المخرطة">
+        <img src="media/posters/lathe-operation.jpg" alt="تشغيل قطعة معدنية على المخرطة" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>شغل على المخرطة</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g07.jpg" data-cap="أعمدة ومحاور">
+        <img src="media/photos/g07.jpg" alt="مجموعة أعمدة ومحاور معدنية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>أعمدة ومحاور</b></figcaption>
+      </figure>
+      <figure class="g-item tall reveal" data-type="photo" data-src="media/photos/g09.jpg" data-cap="قرص أحمر">
+        <img src="media/photos/g09.jpg" alt="قرص معدني مطلي باللون الأحمر" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>قرص أحمر</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/auger.mp4" data-poster="media/posters/auger.jpg" data-cap="تصنيع حلزون">
+        <img src="media/posters/auger.jpg" alt="تصنيع حلزون معدني" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>تصنيع حلزون</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g10.jpg" data-cap="قطع غيار معدات">
+        <img src="media/photos/g10.jpg" alt="قطع غيار معدات معدنية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>قطع غيار معدات</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g11.jpg" data-cap="تجميع معدة">
+        <img src="media/photos/g11.jpg" alt="تجميع معدة ورشة معدنية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>تجميع معدة</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/long-shaft.mp4" data-poster="media/posters/long-shaft.jpg" data-cap="عمود طويل">
+        <img src="media/posters/long-shaft.jpg" alt="خراطة عمود معدني طويل" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>عمود طويل</b></figcaption>
+      </figure>
+      <figure class="g-item wide reveal" data-type="photo" data-src="media/photos/g13.jpg" data-cap="تشطيب قرص على المخرطة">
+        <img src="media/photos/g13.jpg" alt="تشطيب قرص معدني على المخرطة" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>تشطيب قرص على المخرطة</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g14.jpg" data-cap="ترس وعمود">
+        <img src="media/photos/g14.jpg" alt="ترس وعمود معدني مجمع" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>ترس وعمود</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/die-work.mp4" data-poster="media/posters/die-work.jpg" data-cap="شغل داية">
+        <img src="media/posters/die-work.jpg" alt="تشغيل داية معدنية" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>شغل داية</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g15.jpg" data-cap="فلانشة معدنية">
+        <img src="media/photos/g15.jpg" alt="فلانشة معدنية دائرية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>فلانشة معدنية</b></figcaption>
+      </figure>
+      <figure class="g-item wide reveal" data-type="photo" data-src="media/photos/g16.jpg" data-cap="تحميل قطع غيار">
+        <img src="media/photos/g16.jpg" alt="تحميل قطع غيار معدنية على سيارة نقل" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>تحميل قطع غيار</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/machine-repair.mp4" data-poster="media/posters/machine-repair.jpg" data-cap="صيانة معدة">
+        <img src="media/posters/machine-repair.jpg" alt="صيانة معدة ورشة" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>صيانة معدة</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g17.jpg" data-cap="معدة ورشة">
+        <img src="media/photos/g17.jpg" alt="معدة ورشة معدنية برتقالية" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>معدة ورشة</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g18.jpg" data-cap="تشكيل أقواس">
+        <img src="media/photos/g18.jpg" alt="أقواس معدنية مشكلة" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>تشكيل أقواس</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/precision-work.mp4" data-poster="media/posters/precision-work.jpg" data-cap="تشطيب دقيق">
+        <img src="media/posters/precision-work.jpg" alt="تشطيب دقيق لقطعة معدنية" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>تشطيب دقيق</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g08.jpg" data-cap="عمود مخروط">
+        <img src="media/photos/g08.jpg" alt="عمود معدني مخروط" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>عمود مخروط</b></figcaption>
+      </figure>
+      <figure class="g-item reveal" data-type="photo" data-src="media/photos/g12.jpg" data-cap="قطعة تشكيل">
+        <img src="media/photos/g12.jpg" alt="قطعة معدنية بعد التشكيل" loading="lazy" decoding="async">
+        <span class="g-type">صورة</span>
+        <figcaption class="g-cap"><b>قطعة تشكيل</b></figcaption>
+      </figure>
+      <figure class="g-item is-video reveal" data-type="video" data-src="media/videos/hero.mp4" data-poster="media/posters/hero-poster.jpg" data-cap="خراطة عمود كبير">
+        <img src="media/posters/hero-poster.jpg" alt="خراطة عمود معدني كبير" loading="lazy" decoding="async">
+        <span class="g-type">فيديو</span>
+        <div class="g-play"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <figcaption class="g-cap"><b>خراطة عمود كبير</b></figcaption>
+      </figure>
+    </div>
+
+    <div class="g-more reveal">
+      <a href="https://wa.me/201280523698?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B4%D9%88%D9%81%20%D8%B4%D8%BA%D9%84%20%D8%A3%D9%83%D8%AA%D8%B1%20%D9%88%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9." target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+        اطلب شغل زيه على واتساب
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="sec process" id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">04 — طريقة الشغل</span>
+      <h2>إزاي بنحوّل طلبك لقطعة <span class="grad">جاهزة</span></h2>
+      <p>أربع خطوات واضحة، من أول ما تكلمنا لحد ما تستلم القطعة.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-line" aria-hidden="true"></div>
+      <div class="step reveal" data-d="1">
+        <div class="step-num">01</div>
+        <div class="step-body">
+          <h3>ابعت الطلب</h3>
+          <p>صورة القطعة أو المقاسات أو وصف المشكلة على واتساب، وهنرد عليك.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="2">
+        <div class="step-num">02</div>
+        <div class="step-body">
+          <h3>معاينة وتحديد</h3>
+          <p>بنشوف القطعة أو العينة، ونحدد طريقة التنفيذ والوقت المتوقع.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="3">
+        <div class="step-num">03</div>
+        <div class="step-body">
+          <h3>التنفيذ</h3>
+          <p>خراطة وتشكيل وصيانة على المخرطة، مع متابعة كل مرحلة.</p>
+        </div>
+      </div>
+      <div class="step reveal" data-d="4">
+        <div class="step-num">04</div>
+        <div class="step-body">
+          <h3>التسليم</h3>
+          <p>قطعة جاهزة للمقاس، مع إمكانية المتابعة بعد التسليم.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY ===== -->
+<section class="sec-tight" id="why">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-txt reveal">
+        <span class="kicker">05 — ليه إحنا</span>
+        <h2>الفرق إن الشغل <span class="grad">بيتعمل مرة واحدة صح</span></h2>
+        <p>
+          في الخراطة، الفرق بين قطعة شغالة وقطعة بتضيع وقتك هو الدقة. عشان كده بنشتغل على المقاس، وبنراجع كل قطعة قبل التسليم، وبنقولك بصراحة لو الطلب محتاج تعديل.
+        </p>
+        <div class="why-grid" style="margin-top:26px">
+          <div class="why">
+            <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 12 4 4L19 6"/></svg></span>
+            <div><h3>دقة في المقاسات</h3><p>شغل مظبوط على المقاس المطلوب، من أول قطعة.</p></div>
+          </div>
+          <div class="why">
+            <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="3.4"/></svg></span>
+            <div><h3>خبرة عملية</h3><p>إيد بتشتغل على المعدن كل يوم، مش كلام نظري.</p></div>
+          </div>
+          <div class="why">
+            <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.8 2.8-2.2-2.2 2.8-2.8Z"/></svg></span>
+            <div><h3>حلول للقطع الصعبة</h3><p>بنصنّع اللي مش متوفر، وبنصلّح اللي اتقال عليه تالف.</p></div>
+          </div>
+          <div class="why">
+            <span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></span>
+            <div><h3>تواصل مباشر</h3><p>بتتكلم مع صاحب الورشة، من غير وسيط ولا لف ودوران.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-media reveal" data-d="1" style="padding-bottom:0">
+        <div class="am-main" style="aspect-ratio:4/4.3">
+          <img src="media/photos/g01.jpg" alt="قرص معدني كبير بعد الخراطة في ورشة السلام ستيل" loading="lazy" decoding="async">
+        </div>
+        <div class="am-badge" style="top:auto;bottom:18px;inset-inline-start:18px">
+          <i></i> قطع على المقاس
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">06 — كلم حد بنفسه</span>
+      <h2>أرقام <span class="grad">الملاك</span> مباشرة</h2>
+      <p>مفيش سكرتارية ولا تحويلات — اتصل أو ابعت واتساب لأي حد من الملاك وهيرد عليك بنفسه.</p>
+    </div>
+
+    <div class="team-grid">
+      <article class="person reveal" data-d="1">
+        <div class="person-avatar">م</div>
+        <h3>مصطفي</h3>
+        <div class="role">مالك الورشة · للتواصل المباشر</div>
+        <a class="phone" href="tel:+201280523698" dir="ltr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          01280523698
+        </a>
+        <div class="person-actions">
+          <a href="tel:+201280523698" class="btn btn-ghost btn-sm">اتصال</a>
+          <a href="https://wa.me/201280523698" target="_blank" rel="noopener" class="btn btn-wa btn-sm">واتساب</a>
+        </div>
+      </article>
+
+      <article class="person reveal" data-d="2">
+        <div class="person-avatar">إ</div>
+        <h3>اسلام</h3>
+        <div class="role">مالك الورشة · للتواصل المباشر</div>
+        <a class="phone" href="tel:+201271789263" dir="ltr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          01271789263
+        </a>
+        <div class="person-actions">
+          <a href="tel:+201271789263" class="btn btn-ghost btn-sm">اتصال</a>
+          <a href="https://wa.me/201271789263" target="_blank" rel="noopener" class="btn btn-wa btn-sm">واتساب</a>
+        </div>
+      </article>
+
+      <article class="person reveal" data-d="3">
+        <div class="person-avatar">س</div>
+        <h3>السيد</h3>
+        <div class="role">مالك الورشة · للتواصل المباشر</div>
+        <a class="phone" href="tel:+201284601117" dir="ltr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          01284601117
+        </a>
+        <div class="person-actions">
+          <a href="tel:+201284601117" class="btn btn-ghost btn-sm">اتصال</a>
+          <a href="https://wa.me/201284601117" target="_blank" rel="noopener" class="btn btn-wa btn-sm">واتساب</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head split reveal">
+      <span class="kicker">07 — تواصل معانا</span>
+      <h2>ابعت طلبك… <span class="grad">وهنرد عليك</span></h2>
+      <p>اكتب تفاصيل الشغل أو ابعت صورة القطعة، والرسالة هتوصلك مباشرة على واتساب الورشة.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="quote reveal" id="quoteForm" novalidate>
+        <h3>طلب عرض سعر / استفسار</h3>
+        <p>املأ البيانات وهنفتحلك واتساب برسالة جاهزة فيها طلبك.</p>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="qName">الاسم</label>
+            <input type="text" id="qName" name="name" placeholder="اسمك" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="qPhone">رقم الموبايل</label>
+            <input type="tel" id="qPhone" name="phone" placeholder="01xxxxxxxxx" inputmode="tel" autocomplete="tel" dir="ltr" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="qType">نوع الشغل</label>
+          <select id="qType" name="type">
+            <option>خراطة معادن</option>
+            <option>تصنيع قطعة غيار</option>
+            <option>تروس وبكرات</option>
+            <option>معدات مصانع العلف</option>
+            <option>صيانة معدة</option>
+            <option>تشكيل ولحام</option>
+            <option>استفسار عام</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="qDetails">تفاصيل الطلب</label>
+          <textarea id="qDetails" name="details" placeholder="اكتب المقاسات، نوع المعدن، أو وصف المشكلة… ولو عندك صورة ابعتها على واتساب بعد كده."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.6-6c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3Z"/></svg>
+          ابعت الطلب على واتساب
+        </button>
+        <div class="form-note">هيتم تحويلك لواتساب برسالة فيها بيانات طلبك.</div>
+      </form>
+
+      <div class="contact-side">
+        <a class="info-card reveal" data-d="1" href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener">
+          <span class="ic-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><b>الموقع</b><span>بجوار الشعراوي لمواد البناء</span></div>
+          <span class="ic-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+        </a>
+
+        <a class="info-card reveal" data-d="2" href="tel:+201280523698">
+          <span class="ic-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+          <div><b>اتصل بينا</b><span dir="ltr" style="display:inline-block">01280523698 · 01271789263 · 01284601117</span></div>
+          <span class="ic-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span>
+        </a>
+
+        <div class="map-card reveal" data-d="3">
+          <iframe
+            src="https://maps.google.com/maps?q=30.59721,31.53004&amp;z=16&amp;hl=ar&amp;output=embed"
+            title="موقع ورشة السلام ستيل على الخريطة"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+          <div class="map-overlay">
+            <div class="mo-txt"><b>السلام ستيل</b><span>30.59721, 31.53004 · بجوار الشعراوي لمواد البناء</span></div>
+            <a href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener" class="btn btn-primary btn-sm">افتح الخريطة</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec-tight" id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="kicker">08 — أسئلة متكررة</span>
+      <h2>أسئلة <span class="grad">بتتكرر</span> علينا</h2>
+      <p>لو سؤالك مش موجود، ابعتلنا على واتساب وهنرد عليك.</p>
+    </div>
+
+    <div class="faq-wrap">
+      <details class="faq reveal" open>
+        <summary>بتعملوا إيه بالظبط؟ <span class="plus"></span></summary>
+        <div class="faq-body">بنقدم خراطة وتشكيل معادن، تصنيع قطع غيار، تروس وبكرات، وصيانة معدات ورش ومصانع — بما فيها دايات ودرافيل وقطع غيار خطوط العلف.</div>
+      </details>
+      <details class="faq reveal">
+        <summary>بتصنّعوا قطع غيار على المقاس؟ <span class="plus"></span></summary>
+        <div class="faq-body">أيوه. ابعت صورة القطعة أو المقاسات أو الرسم على واتساب، وهنقولك الإمكانية والوقت والتكلفة التقريبية.</div>
+      </details>
+      <details class="faq reveal">
+        <summary>بتخدموا مصانع العلف؟ <span class="plus"></span></summary>
+        <div class="faq-body">أيوه، من شغلنا دايات ودرافيل وقطع غيار خطوط العلف والمكابس. لو عندك قطعة تالفة ابعت صورتك وهنشوفها.</div>
+      </details>
+      <details class="faq reveal">
+        <summary>إزاي أطلب وأنا مش في المكان؟ <span class="plus"></span></summary>
+        <div class="faq-body">ابعت صورة القطعة ووصف المشكلة والمقاسات على واتساب، أو كلمنا على أي رقم من أرقام الملاك، وهنرتب طريقة الاستلام والتنفيذ.</div>
+      </details>
+      <details class="faq reveal">
+        <summary>فيه توصيل؟ <span class="plus"></span></summary>
+        <div class="faq-body">التوصيل بيتحدد حسب المكان وحجم القطعة — كلمنا وهنقولك أنسب طريقة توصل بيها.</div>
+      </details>
+      <details class="faq reveal">
+        <summary>مواعيد الزيارة إيه؟ <span class="plus"></span></summary>
+        <div class="faq-body">كلمنا قبل الزيارة لتأكيد الموعد، وهنستقبلك ونشوف القطعة على الطبيعة ونحدد طريقة التنفيذ.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="sec-tight">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <h2>عندك قطعة محتاجة <span class="grad">خراطة</span>؟</h2>
+      <p>ابعت صورة على واتساب، أو كلم أي حد من الملاك مباشرة — وهنقولك الحل والوقت.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/201280523698?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%82%D8%B7%D8%B9%D8%A9%20%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%D8%A9%20%D8%AE%D8%B1%D8%A7%D8%B7%D8%A9%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          ابعت على واتساب
+        </a>
+        <a href="tel:+201280523698" class="btn btn-ghost">اتصل بينا</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#home" class="brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M32 3 57 17v30L32 61 7 47V17L32 3Z" fill="#12151a" stroke="#ff6a00" stroke-width="2.4"/>
+            <circle cx="32" cy="32" r="13" stroke="#ff6a00" stroke-width="3.2"/>
+            <circle cx="32" cy="32" r="4.6" fill="#ff6a00"/>
+          </svg>
+          <span class="brand-txt"><b>السلام ستيل</b><span>خراطة وتشكيل المعادن</span></span>
+        </a>
+        <p>ورشة خراطة وتشكيل معادن وصيانة معدات ورش. بنشتغل على المقاس، وبنصنّع اللي مش متوفر، وبنصلّح اللي اتقال عليه تالف.</p>
+        <div class="foot-social">
+          <a href="https://wa.me/201280523698" target="_blank" rel="noopener" aria-label="واتساب">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          </a>
+          <a href="tel:+201280523698" aria-label="اتصال">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          </a>
+          <a href="https://maps.google.com/?q=30.59721,31.53004" target="_blank" rel="noopener" aria-label="الموقع">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="foot-col">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#work">شغلنا</a></li>
+          <li><a href="#process">إزاي بنشتغل</a></li>
+          <li><a href="#team">أرقام الملاك</a></li>
+          <li><a href="#faq">أسئلة متكررة</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>تواصل معانا</h4>
+        <div class="fc-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><b>العنوان</b>بجوار الشعراوي لمواد البناء</div>
+        </div>
+        <div class="fc-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <div><b>مصطفي</b><span>01280523698</span></div>
+        </div>
+        <div class="fc-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <div><b>اسلام</b><span>01271789263</span></div>
+        </div>
+        <div class="fc-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <div><b>السيد</b><span>01284601117</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> السلام ستيل — جميع الحقوق محفوظة.</span>
+      <span>خراطة وتشكيل المعادن · صيانة معدات الورش</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATERS ===== -->
+<div class="floaters">
+  <a href="https://wa.me/201280523698" target="_blank" rel="noopener" class="fab fab-wa" aria-label="واتساب">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.6-6c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.8-1.8c-.2-.4-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.5 4c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2 2 0 0 0 .2-1.2c-.1-.1-.3-.2-.6-.3Z"/></svg>
+  </a>
+  <a href="tel:+201280523698" class="fab fab-call" aria-label="اتصال">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+  </a>
+  <button class="fab fab-top" id="toTop" aria-label="العودة للأعلى">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+</div>
+
+<div class="mobile-bar">
+  <a href="tel:+201280523698" class="btn btn-primary">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    اتصل بينا
+  </a>
+  <a href="https://wa.me/201280523698" target="_blank" rel="noopener" class="btn btn-wa">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+    واتساب
+  </a>
+</div>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="معرض الأعمال">
+  <div class="lb-stage">
+    <button class="lb-close" id="lbClose" aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <span class="lb-count" id="lbCount"></span>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="السابق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="التالي">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <div id="lbContent"></div>
+    <div class="lb-cap" id="lbCap"></div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const $ = (s, c) => (c || document).querySelector(s);
+  const $$ = (s, c) => Array.from((c || document).querySelectorAll(s));
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- year ---------- */
+  const yearEl = $('#year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  /* ---------- progress + header ---------- */
+  const progress = $('#progress');
+  const header = $('#siteHeader');
+  const toTop = $('#toTop');
+  function onScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress) progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    if (header) header.classList.toggle('scrolled', y > 12);
+    if (toTop) toTop.classList.toggle('show', y > 700);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- mobile menu ---------- */
+  const burger = $('#burger');
+  const mobileMenu = $('#mobileMenu');
+  function setMenu(open) {
+    if (!burger || !mobileMenu) return;
+    burger.classList.toggle('open', open);
+    mobileMenu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    document.body.classList.toggle('locked', open);
+  }
+  if (burger) burger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+  $$('#mobileMenu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  /* ---------- nav active on scroll ---------- */
+  const navLinks = $$('.nav-links a');
+  const sections = navLinks.map(a => $(a.getAttribute('href'))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const navObs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id));
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(s => navObs.observe(s));
+  }
+
+  /* ---------- reveal ---------- */
+  const revealEls = $$('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('in'); revObs.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(el => revObs.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+
+  /* ---------- hero video ---------- */
+  const heroVideo = $('.hero-media video');
+  if (heroVideo && reduceMotion) {
+    heroVideo.pause();
+    heroVideo.removeAttribute('autoplay');
+  }
+
+  /* ---------- gallery filter ---------- */
+  const gallery = $('#gallery');
+  const filterBtns = $$('.filters button');
+  function visibleItems() {
+    return $$('.g-item', gallery).filter(el => !el.hidden);
+  }
+  filterBtns.forEach(btn => {
+    btn.setAttribute('aria-pressed', btn.classList.contains('active') ? 'true' : 'false');
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      const f = btn.dataset.filter;
+      $$('.g-item', gallery).forEach(item => {
+        item.hidden = !(f === 'all' || item.dataset.type === f);
+      });
+    });
+  });
+
+  /* ---------- lightbox ---------- */
+  const lightbox = $('#lightbox');
+  const lbContent = $('#lbContent');
+  const lbCap = $('#lbCap');
+  const lbCount = $('#lbCount');
+  let lbIndex = 0;
+  let lbItems = [];
+
+  function renderLightbox() {
+    const item = lbItems[lbIndex];
+    if (!item) return;
+    lbContent.innerHTML = '';
+    const type = item.dataset.type;
+    if (type === 'video') {
+      const v = document.createElement('video');
+      v.src = item.dataset.src;
+      v.poster = item.dataset.poster || '';
+      v.controls = true;
+      v.autoplay = true;
+      v.playsInline = true;
+      v.muted = true;
+      v.preload = 'metadata';
+      lbContent.appendChild(v);
+    } else {
+      const img = document.createElement('img');
+      img.src = item.dataset.src;
+      img.alt = item.dataset.cap || 'عمل من ورشة السلام ستيل';
+      lbContent.appendChild(img);
+    }
+    lbCap.textContent = item.dataset.cap || '';
+    lbCount.textContent = (lbIndex + 1) + ' / ' + lbItems.length;
+  }
+  function openLightbox(item) {
+    lbItems = visibleItems();
+    lbIndex = Math.max(0, lbItems.indexOf(item));
+    renderLightbox();
+    lightbox.classList.add('open');
+    document.body.classList.add('locked');
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.classList.remove('locked');
+    lbContent.innerHTML = '';
+  }
+  function moveLightbox(dir) {
+    if (!lbItems.length) return;
+    lbIndex = (lbIndex + dir + lbItems.length) % lbItems.length;
+    renderLightbox();
+  }
+  if (gallery) {
+    $$('.g-item', gallery).forEach(item => {
+      item.tabIndex = 0;
+      item.setAttribute('role', 'button');
+      item.setAttribute('aria-label', 'افتح ' + (item.dataset.cap || 'العمل'));
+      item.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(item);
+        }
+      });
+    });
+    gallery.addEventListener('click', e => {
+      const item = e.target.closest('.g-item');
+      if (item) openLightbox(item);
+    });
+  }
+  $('#lbClose').addEventListener('click', closeLightbox);
+  $('#lbPrev').addEventListener('click', () => moveLightbox(-1));
+  $('#lbNext').addEventListener('click', () => moveLightbox(1));
+  lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', e => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') moveLightbox(1);
+    if (e.key === 'ArrowRight') moveLightbox(-1);
+  });
+
+  /* ---------- FAQ: one open at a time ---------- */
+  $$('.faq').forEach(d => {
+    d.addEventListener('toggle', () => {
+      if (d.open) {
+        $$('.faq[open]').forEach(other => { if (other !== d) other.open = false; });
+      }
+    });
+  });
+
+  /* ---------- quote form -> WhatsApp ---------- */
+  const form = $('#quoteForm');
+  if (form) {
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = $('#qName').value.trim();
+      const phone = $('#qPhone').value.trim();
+      const type = $('#qType').value;
+      const details = $('#qDetails').value.trim();
+      function markErr(el) {
+        el.classList.add('error');
+        el.focus();
+        el.addEventListener('input', () => el.classList.remove('error'), { once: true });
+      }
+      if (!name) { markErr($('#qName')); return; }
+      if (phone.replace(/\D/g, '').length < 10) { markErr($('#qPhone')); return; }
+      const msg = 'السلام عليكم، طلب من موقع السلام ستيل\n' +
+        'الاسم: ' + name + '\n' +
+        'الموبايل: ' + phone + '\n' +
+        'نوع الشغل: ' + type + '\n' +
+        'التفاصيل: ' + (details || '—');
+      window.open('https://wa.me/201280523698?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  }
+
+  /* ---------- back to top ---------- */
+  if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }));
+})();
+</script>
+</body>
+</html>
